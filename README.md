@@ -6,7 +6,7 @@ TaskFlow is a full-stack task management application built with the MERN stack. 
 
 - **Frontend:** https://taskflow-mern-task-management-client.vercel.app/
 - **Backend:** https://taskflow-api-jhlo.onrender.com/
-- **GitHub repository:** Add your public repository URL here.
+- **GitHub repository:** https://github.com/PabbaShirisha/taskflow-mern-task-management.git
 
 > The frontend is deployed on Vercel, the backend API is deployed on Render, and task data is stored in MongoDB Atlas.
 
@@ -15,11 +15,24 @@ TaskFlow is a full-stack task management application built with the MERN stack. 
 ### Dashboard
 ![TaskFlow dashboard](docs/dashboard.png)
 
+<img width="1920" height="1860" alt="image" src="https://github.com/user-attachments/assets/84b22d21-0834-4d81-afeb-58b9e5523151" />
+
 ### Create task
 ![Create task dialog](docs/create-task.png)
 
+<img width="1912" height="823" alt="image" src="https://github.com/user-attachments/assets/633adc0d-9aee-45a4-8e50-16a74658bb65" />
+
+
 ### Edit task
 ![Edit task dialog](docs/edit-task.png)
+
+<img width="1912" height="822" alt="image" src="https://github.com/user-attachments/assets/b8ff2768-1581-408b-9c7c-cfda323f10fa" />
+
+### Staus filter
+<img width="1920" height="1399" alt="image" src="https://github.com/user-attachments/assets/2c5d4490-e449-4f22-94a2-9982313ccaab" />
+
+### Prority filter
+<img width="1920" height="1170" alt="image" src="https://github.com/user-attachments/assets/da1ea20b-1358-4dc6-b04c-9e542fef8286" />
 
 ## Features
 
